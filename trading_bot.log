@@ -1,0 +1,28 @@
+2026-05-01 15:12:40,955 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:12:41,917 - root - INFO - Attempting to place MARKET BUY order for 0.001 BTCUSDT
+2026-05-01 15:12:42,832 - root - INFO - MARKET order successful: {'orderId': 13096068177, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'qneJwGgBE0VvERwBz1oiri', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777628562542}
+2026-05-01 15:32:29,364 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:32:30,494 - root - INFO - Attempting to place LIMIT SELL order for 0.001 BTCUSDT at 85000.0
+2026-05-01 15:32:31,302 - root - INFO - LIMIT order successful: {'orderId': 13096125328, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Jwra4jY92AlHyY13ZW0qCR', 'price': '85000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777629751057}
+2026-05-01 15:46:04,855 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:46:05,614 - root - INFO - Attempting to place STOP_MARKET BUY order for 0.001 BTCUSDT at stop price 60000.0
+2026-05-01 15:46:06,500 - root - ERROR - Binance API Exception in STOP_MARKET order: 400 - Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-01 15:48:34,259 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:48:35,018 - root - INFO - Attempting to place STOP_MARKET BUY order for 0.001 BTCUSDT at stop price 60000.0
+2026-05-01 15:48:35,940 - root - ERROR - Binance API Exception in STOP_MARKET order: 400 - Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-01 15:49:26,081 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:49:39,714 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:49:54,316 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:50:06,389 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:50:18,078 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:50:29,820 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:50:42,935 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:51:00,031 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:51:18,232 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:51:27,675 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:53:15,617 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:53:17,358 - root - INFO - Attempting to place STOP_MARKET BUY order for 0.001 BTCUSDT at stop price 60000.0
+2026-05-01 15:53:18,248 - root - ERROR - Binance API Exception in STOP_MARKET order: 400 - Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-01 15:55:44,757 - root - INFO - Initializing Binance Testnet Client.
+2026-05-01 15:55:45,825 - root - INFO - Attempting to place LIMIT BUY order for 0.002 BTCUSDT at 58411.0
+2026-05-01 15:55:46,394 - root - INFO - LIMIT order successful: {'orderId': 13096186839, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '5ZgGrMZbQQpqBQ6y7jF0ed', 'price': '58411.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777631146127}
